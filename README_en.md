@@ -4,7 +4,7 @@
 [![Language](https://img.shields.io/badge/Language-English%20%7C%20Japanese-blue)](docs/)
 
 <p align="left">
-  <img src="./assets/cover_design.png" width="80%">
+  <img src="./assets/cover_design.png" width="90%">
 </p
 
 *他の言語で読む: [日本語](README.md)*
@@ -102,6 +102,7 @@ This book is part of a series of open-source research projects:
 | **The AI Forecast Registry** | The AI Forecast Registry — Recording What Was Predicted, Before It Resolves | [GitHub](https://github.com/Leading-AI-IO/the-ai-forecast-registry)  |
 | **the Japan Breach Registry 2026** | The Japan Breach Registry 2026 | [GitHub](https://github.com/Leading-AI-IO/the-japan-breach-registry-2026)  |
 | **Enterprise Security in The AI Era** | Where the Patch Ends — Reading Enterprise Security in the AI Era from the World’s Proposals | [GitHub](https://github.com/Leading-AI-IO/enterprise-security-in-the-ai-era)  |
+| **User Interface in the AI Era** | User Interface in the AI Era: Redefining the Relationship Between Humans and AI | [GitHub](https://github.com/Leading-AI-IO/user-interface-in-the-ai-era)  |
 
 ---
 
